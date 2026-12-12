@@ -1,8 +1,8 @@
 # The full build (Latin + Tamil) is ./build.sh at the repository root.
 # This config builds the Latin part only, with gftools.
 sources:
-  - FawzarTurtleSmooth.glyphs
-familyName: "Fawzar Turtle Smooth"
+  - TurtleSmooth.glyphs
+familyName: "Turtle Smooth"
 buildVariable: false
 buildOTF: false
 buildWebfont: false
