@@ -1,4 +1,4 @@
-# Fawzar Turtle Smooth
+# Turtle Smooth
 
 A forward-leaning techno display typeface for **Latin and Tamil**, built from octagonal shapes with softened corners.
 
@@ -11,11 +11,11 @@ A forward-leaning techno display typeface for **Latin and Tamil**, built from oc
 
 ```
 pip install -r requirements.txt
-./build.sh
+sh build.sh
 ```
 
-1. The Latin is compiled from `sources/FawzarTurtleSmooth.glyphs`.
-2. `scripts/tamil.py` rebuilds the Tamil from `sources/NotoSansTamil-Bold.ttf` in the Fawzar Turtle Smooth construction:
+1. The Latin is compiled from `sources/TurtleSmooth.glyphs`.
+2. `scripts/tamil.py` rebuilds the Tamil from `sources/NotoSansTamil-Bold.ttf` in the Turtle Smooth construction:
    it scales the letters to the Latin x-height, adds weight to the horizontals, redraws curves as straight and 45° edges,
    softens the corners and applies the 20.3° slant. It keeps Noto's OpenType shaping, adjusts the shaping positions to match,
    and merges the result into the font.
