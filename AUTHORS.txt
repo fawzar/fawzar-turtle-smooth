@@ -1,0 +1,3 @@
+# This is the official list of project authors for copyright purposes.
+Fawzar
+The Noto Project Authors (Tamil letter structure and shaping, via Noto Sans Tamil)

@@ -1,0 +1,5 @@
+build/
+venv/
+.DS_Store
+*.tamil-part.ttf
+*.latin-part.ttf

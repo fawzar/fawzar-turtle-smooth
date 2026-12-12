@@ -1,0 +1,4 @@
+fontmake>=3.9
+fonttools>=4.50
+shapely>=2.0
+skia-pathops>=0.8
