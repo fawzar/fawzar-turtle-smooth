@@ -1,7 +1,7 @@
-"""Add Tamil to Fawzar Turtle Smooth.
+"""Add Tamil to Turtle Smooth.
 
 Tamil letter structure and OpenType shaping come from Noto Sans Tamil Bold (SIL OFL 1.1,
-Copyright 2022 The Noto Project Authors). Every outline is rebuilt in the Fawzar Turtle Smooth
+Copyright 2022 The Noto Project Authors). Every outline is rebuilt in the Turtle Smooth
 construction: scaled to the Latin x-height, horizontals thickened, converted to
 horizontal/vertical/45-degree edges, corners softened and slanted 20.3 degrees.
 
@@ -24,7 +24,7 @@ LATIN, NOTO, OUT = sys.argv[1:4]
 SCALE = 616 / 562          # Noto Tamil body height -> Latin x-height
 THICK = 14                 # extra weight added to each side of horizontal strokes
 TRACK = 40                 # looser spacing to match the Latin
-COPYRIGHT = ("Copyright 2026 The Fawzar Turtle Smooth Project Authors (https://github.com/fawzar/fawzar-turtle-smooth), "
+COPYRIGHT = ("Copyright 2026 The Turtle Smooth Project Authors (https://github.com/fawzar/fawzar-turtle-smooth), "
              "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tamil)")
 
 # ---------------------------------------------------------------- 1. Tamil subset of Noto

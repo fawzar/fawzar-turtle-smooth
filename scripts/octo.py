@@ -1,5 +1,5 @@
 """Octilinear conversion: turn arbitrary outlines into shapes made of
-horizontal, vertical and 45-degree edges (the Fawzar Turtle Smooth construction)."""
+horizontal, vertical and 45-degree edges (the Turtle Smooth construction)."""
 import math
 from shapely.geometry import Polygon, MultiPolygon, LinearRing
 from shapely.ops import unary_union

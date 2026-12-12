@@ -1,4 +1,4 @@
-"""Build Fawzar Turtle Smooth Regular (Google Fonts ready) from the traced BoldItalic TTF.
+"""Build Turtle Smooth Regular (Google Fonts ready) from the traced BoldItalic TTF.
 
 usage: python build.py SRC.ttf OUT.ttf
 All drawing happens in *upright* design space (slant removed), then gets skewed back.
@@ -18,10 +18,10 @@ from shapely import affinity
 import glyphsets
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-FAMILY = "Fawzar Turtle Smooth"
-PSFAM = "FawzarTurtleSmooth"
+FAMILY = "Turtle Smooth"
+PSFAM = "TurtleSmooth"
 VERSION = "1.000"
-COPYRIGHT = "Copyright 2026 The Fawzar Turtle Smooth Project Authors (https://github.com/fawzar/fawzar-turtle-smooth)"
+COPYRIGHT = "Copyright 2026 The Turtle Smooth Project Authors (https://github.com/fawzar/fawzar-turtle-smooth)"
 DESIGNER = "Fawzar"
 
 S, B = 173, 154          # vertical stem, horizontal bar
